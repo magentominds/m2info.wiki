@@ -1,2 +1,2 @@
 Store information for later use
-[debug]
+* [Debug information](Debug)
