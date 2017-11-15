@@ -1,4 +1,3 @@
-### Debug layout
 **Find out which layout files get loaded**
 ```
 File: {root}/vendor/magento/framework/View/Model/Layout/Merge.php
