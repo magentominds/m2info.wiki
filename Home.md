@@ -1,1 +1,2 @@
-Welcome to the m2info wiki!
+Store information for later use
+[debug]
