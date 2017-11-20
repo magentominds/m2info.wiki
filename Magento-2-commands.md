@@ -1,1 +1,0 @@
-[Commands](https://firebearstudio.com/blog/magento-2-command-line-tool-binmagento.html)
